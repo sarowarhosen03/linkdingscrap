@@ -3,3 +3,4 @@ node_modules
 head
 user_data
 uploads/*
+config.bat
